@@ -53,7 +53,7 @@ function ServiceHero() {
               </Link>
             </Button>
             <Button size="lg" variant="outline" className="rounded-2xl h-16 px-10 text-lg font-bold border-2 border-blue-600 text-blue-600 dark:text-blue-400 hover:bg-blue-50 transition-colors" asChild>
-              <Link href="/contact">See Our Portfolio</Link>
+              <Link href="/portfolio">See Our Portfolio</Link>
             </Button>
           </div>
         </motion.div>

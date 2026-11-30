@@ -89,14 +89,12 @@ export default function WebDevelopmentClientPage() {
               className="flex flex-wrap gap-4"
             >
               <Button size="lg" className="rounded-full px-10 h-14 text-lg font-bold group shadow-lg shadow-primary/20" asChild>
-                <a href="#contact">
+                <a href="/contact">
                   Start Project <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </a>
               </Button>
               <Button size="lg" variant="outline" className="rounded-full px-10 h-14 text-lg font-bold backdrop-blur-sm">
-              <a href="/contact">
-                  Tell Me Now
-                </a>
+              <a href="/portfolio">Our Work</a>
               </Button>
             </motion.div>
           </div>

@@ -11,6 +11,8 @@ import {
 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import WebDesignTabs from "@/components/WebDesignTabs";
+import Image from "next/image"
+import Link from "next/link"
 
 // --- Data ---
 
@@ -102,7 +104,7 @@ export default function AboutPage() {
                 className="relative aspect-square bg-gradient-to-tr from-primary to-accent rounded-[4rem] rotate-3 overflow-hidden hidden lg:block shadow-2xl"
               >
                 <img
-                  src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80"
+                  src="/my-image-1.jpeg"
                   className="w-full h-full object-cover mix-blend-overlay opacity-80 -rotate-3 scale-110"
                   alt="Team collaboration"
                 />

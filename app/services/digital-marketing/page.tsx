@@ -93,7 +93,7 @@ export default function DigitalMarketingPage() {
               className="flex flex-wrap gap-4"
             >
               <Button size="lg" className="rounded-full px-8 h-14 text-lg font-bold bg-orange-600 hover:bg-orange-700 text-white shadow-lg shadow-orange-500/20 group">
-                Scale My Business <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                <a href="/contact">Scale My Business</a> <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Button>
             </motion.div>
           </div>
@@ -142,11 +142,11 @@ export default function DigitalMarketingPage() {
               </p>
               
               <div className="flex flex-wrap justify-center lg:justify-start gap-4">
-                <a href="mailto:growth@yourdomain.com" className="flex items-center gap-3 px-8 py-5 bg-white/5 hover:bg-white/10 rounded-2xl transition-all border border-white/10 group shadow-xl">
+                <a href="/contact" className="flex items-center gap-3 px-8 py-5 bg-white/5 hover:bg-white/10 rounded-2xl transition-all border border-white/10 group shadow-xl">
                   <Mail className="text-orange-500 group-hover:scale-110 transition-transform" />
                   <span className="font-bold uppercase tracking-widest text-sm">Email Strategy</span>
                 </a>
-                <a href="https://wa.me/yournumber" className="flex items-center gap-3 px-8 py-5 bg-orange-500 text-white rounded-2xl transition-all hover:scale-105 group shadow-xl">
+                <a href="https://wa.me/+917625903382" className="flex items-center gap-3 px-8 py-5 bg-orange-500 text-white rounded-2xl transition-all hover:scale-105 group shadow-xl">
                   <Megaphone className="group-hover:rotate-12 transition-transform" />
                   <span className="font-bold uppercase tracking-widest text-sm">Free Audit</span>
                 </a>
