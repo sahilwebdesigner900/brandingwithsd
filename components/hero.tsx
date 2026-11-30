@@ -12,7 +12,7 @@ const heroSlides = [
   { src: "/banner-image-5.jpeg", alt: "Web Desiging Team" },
   { src: "/banner-image-2.jpg", alt: "Web Desiging Team" },
   { src: "/banner-image-6.jpeg", alt: "SEO Team" },
-  { src: "/banner-image-3.jpg", alt: "Sahil Dutt Founder" },
+  { src: "/my-image-4.jpeg", alt: "Sahil Dutt Founder" },
   { src: "/banner-image-4.jpg", alt: "Devolopment Team" },
 ]
 

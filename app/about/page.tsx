@@ -87,7 +87,7 @@ export default function AboutPage() {
                     <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
                     <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
                   </span>
-                  Established 2002
+                  Established 2024
                 </div>
                 <h1 className="text-6xl md:text-8xl font-black leading-[0.9] tracking-tighter text-balance">
                   WE DESIGN <br /> <span className="text-muted-foreground/30">DIGITAL</span> <br /> IMPACT.
@@ -105,7 +105,7 @@ export default function AboutPage() {
               >
                 <img
                   src="/my-image-1.jpeg"
-                  className="w-full h-full object-cover mix-blend-overlay opacity-80 -rotate-3 scale-110"
+                  className="w-full h-full object-cover mix-blend-overlay opacity-10 -rotate-3 scale-110"
                   alt="Team collaboration"
                 />
               </motion.div>

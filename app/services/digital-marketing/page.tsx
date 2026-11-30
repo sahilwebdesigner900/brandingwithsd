@@ -156,7 +156,7 @@ export default function DigitalMarketingPage() {
             <div className="hidden lg:block relative group">
               <div className="absolute -inset-4 bg-orange-500/20 rounded-[2rem] blur-xl group-hover:bg-orange-500/30 transition-all" />
               <img 
-                src="https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=2070&auto=format&fit=crop" 
+                src="/my-image-3.jpeg" 
                 className="relative rounded-[2rem] w-full aspect-square object-cover shadow-2xl transition-transform duration-500 group-hover:-translate-y-2" 
                 alt="Marketing Analytics" 
               />

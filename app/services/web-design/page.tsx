@@ -62,7 +62,7 @@ function ServiceHero() {
           <div className="absolute -inset-10 bg-blue-500/20 blur-[100px] rounded-full" />
           <div className="relative z-10 p-4 rounded-[3 rem] bg-white/10 dark:bg-white/5 backdrop-blur-3xl border border-white/20 shadow-2xl">
             <img
-              src="https://images.unsplash.com/photo-1547658719-da2b51169166?q=80&w=1000&auto=format&fit=crop"
+              src="/my-image-withsumit.jpg"
               className="rounded-[2 rem] shadow-lg"
               alt="CMS Management Interface"
             />
@@ -117,7 +117,7 @@ function PerformanceMetrics() {
         <motion.div initial={{ opacity: 0, scale: 0.8 }} whileInView={{ opacity: 1, scale: 1 }} className="relative">
           <div className="absolute inset-0 bg-gradient-to-tr from-blue-500/20 to-cyan-400/20 blur-[120px] rounded-full" />
           <img
-            src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop"
+            src="https://images.unsplash.com/photo-1547658719-da2b51169166?q=80&w=1000&auto=format&fit=crop"
             alt="Dashboard"
             className="rounded-[3rem] shadow-2xl border border-blue-200/50 dark:border-blue-800/30 relative z-10"
           />
