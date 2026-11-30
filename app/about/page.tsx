@@ -105,7 +105,7 @@ export default function AboutPage() {
               >
                 <img
                   src="/my-image-1.jpeg"
-                  className="w-full h-full object-cover mix-blend-overlay opacity-95 -rotate-3 scale-110"
+                  className="w-full h-full object-cover -rotate-3 scale-110"
                   alt="Team collaboration"
                 />
               </motion.div>

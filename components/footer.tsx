@@ -79,7 +79,7 @@ export default function Footer() {
 
             <div className="relative h-64 lg:h-80 flex items-center justify-center">
               <Image
-                src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop"
+                src="/my-image-4.jpeg"
                 alt="Global data visualization"
                 fill
                 className="object-contain rounded-2xl"
