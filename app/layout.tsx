@@ -13,14 +13,15 @@ const jost = Jost({
 })
 export const metadata: Metadata = {
   metadataBase: new URL("https://brandingwithsd.com"),
+  applicationName: "BrandingWithSD",
   title: {
     default: "BrandingWithSD | Web Design, Development & Digital Marketing Agency",
     template: "%s | BrandingWithSD",
   },
   description:
-    "BrandingWithSD is a professional web design, web development, SEO, and digital marketing agency. We specialize in WordPress, Shopify, React, Next.js, Google Business Profile optimization, and custom business websites that help companies grow online.",
+    "BrandingWithSD offers professional web design, development, branding, SEO, and digital marketing services.",
   keywords: [
-    "BrandingWithSD", "Web Design Company",  "Website Development", "Web Development Agency",  "WordPress Development", "Elementor Expert", "Shopify Development", "WooCommerce Development", "React JS Development",  "Next.js Development","Custom Website Development", "Responsive Website Design","Business Website", "Landing Page Design", "Website Redesign","Website Maintenance", "SEO Services", "Local SEO",  "Technical SEO", "Google Business Profile", "Google Business Profile Optimization", "Google Maps SEO", "Digital Marketing", "Google Ads", "Meta Ads", "Facebook Ads", "Instagram Ads", "Organic Marketing", "Social Media Marketing", "Website Speed Optimization", "UI UX Design", "Web Designer India",  "Website Designer Punjab",
+    "BrandingWithSD", "Branding With SD", "Branding withsd", "Web Design Company",  "Website Development", "Web Development Agency",  "WordPress Development", "Elementor Expert", "Shopify Development", "WooCommerce Development", "React JS Development",  "Next.js Development","Custom Website Development", "Responsive Website Design","Business Website", "Landing Page Design", "Website Redesign","Website Maintenance", "SEO Services", "Local SEO",  "Technical SEO", "Google Business Profile", "Google Business Profile Optimization", "Google Maps SEO", "Digital Marketing", "Google Ads", "Meta Ads", "Facebook Ads", "Instagram Ads", "Organic Marketing", "Social Media Marketing", "Website Speed Optimization", "UI UX Design", "Web Designer India",  "Website Designer Punjab",
   ],
   authors: [
     {
@@ -98,6 +99,19 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning className={jost.variable} >
       <body className="antialiased" style= { { fontFamily: "var(--font-jost), sans-serif" } } >
+        {/* Google Website Name Structured Data */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              name: "BrandingWithSD",
+              alternateName: "Branding With SD",
+              url: "https://brandingwithsd.com/",
+            }),
+          }}
+        />
         <ThemeProvider attribute="class" defaultTheme="light" enableSystem>
           {children}
         </ThemeProvider>
