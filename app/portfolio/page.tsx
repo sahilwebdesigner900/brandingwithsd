@@ -31,13 +31,7 @@ const projects = [
     link: "https://outreachautoworks.com/",
     category: "wordpress",
   },
-  {
-    title: "Heros Fashion",
-    desc: "Modern fashion brand website",
-    image: "/portfolio/herosfashion-portfolio.jpg",
-    link: "https://herosfashion.com/",
-    category: "wordpress",
-  },
+  
   {
     title: "Sukoji Elevator",
     desc: "Corporate service website",
@@ -53,10 +47,24 @@ const projects = [
     category: "wordpress",
   },
   {
-    title: "Nadar Properties",
-    desc: "Real state Company",
-    image: "/portfolio/nadarproperties.webp",
-    link: "https://nadarproperties.com/",
+    title: "Xtreme Bond Cleaners",
+    desc: "Local Cleaners service website",
+    image: "/portfolio/extreme-bond-website.png",
+    link: "https://xtremebondcleaners.au/",
+    category: "wordpress",
+  },
+  {
+    title: "Sambhi Services",
+    desc: "Premium Insulation Solutions for a More Comfortable Home",
+    image: "/portfolio/sambhiservices-website.png",
+    link: "https://sambhiservices.com/",
+    category: "wordpress",
+  },
+  {
+    title: "Dakux Records",
+    desc: "A new generation of artists, sounds and stories — built to break through and be heard beyond boundaries.",
+    image: "/portfolio/dakuxrecords-website.png",
+    link: "https://dakuxrecords.com/",
     category: "wordpress",
   },
   {
@@ -64,6 +72,20 @@ const projects = [
     desc: "Ciao Cabs Company",
     image: "/portfolio/rideciao.png",
     link: "https://rideciao.com/",
+    category: "wordpress",
+  },
+  {
+    title: "Nadar Properties",
+    desc: "Real state Company",
+    image: "/portfolio/nadarproperties.webp",
+    link: "https://nadarproperties.com/",
+    category: "wordpress",
+  },
+  {
+    title: "Heros Fashion",
+    desc: "Modern fashion brand website",
+    image: "/portfolio/herosfashion-portfolio.jpg",
+    link: "https://herosfashion.com/",
     category: "wordpress",
   },
   {
