@@ -17,7 +17,7 @@ import Link from "next/link"
 // --- Data ---
 
 const teamMembers = [
-  { name: "Sahil Dutt", role: "Founder & Lead Designer/Developer", image: "/team/webdesigner.webp" },
+  { name: "Sahil Dutt", role: "Founder & Lead Designer/Developer", image: "/my-image-4.jpeg" },
   { name: "Taniya", role: "Manager", image: "/team/webdesigner.webp" },
   { name: "Amritpal Singh", role: "SEO Specialist", image: "/team/seoexpert.webp" },
   { name: "Sumitpal Singh", role: "Senior Designer", image: "/team/sumitpal.webp" },
