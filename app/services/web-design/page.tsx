@@ -80,6 +80,14 @@ function PerformanceMetrics() {
   return (
     <section className="py-24 relative overflow-hidden bg-white dark:bg-slate-950">
       <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+        <motion.div initial={{ opacity: 0, scale: 0.8 }} whileInView={{ opacity: 1, scale: 1 }} className="relative">
+          <div className="absolute inset-0 bg-gradient-to-tr from-blue-500/20 to-cyan-400/20 blur-[120px] rounded-full" />
+          <img
+            src="https://images.unsplash.com/photo-1547658719-da2b51169166?q=80&w=1000&auto=format&fit=crop"
+            alt="Dashboard"
+            className="rounded-[3rem] shadow-2xl border border-blue-200/50 dark:border-blue-800/30 relative z-10"
+          />
+        </motion.div>
         <motion.div 
           initial={{ opacity: 0, x: -50 }}
           whileInView={{ opacity: 1, x: 0 }}
@@ -114,14 +122,7 @@ function PerformanceMetrics() {
           </div>
         </motion.div>
 
-        <motion.div initial={{ opacity: 0, scale: 0.8 }} whileInView={{ opacity: 1, scale: 1 }} className="relative">
-          <div className="absolute inset-0 bg-gradient-to-tr from-blue-500/20 to-cyan-400/20 blur-[120px] rounded-full" />
-          <img
-            src="https://images.unsplash.com/photo-1547658719-da2b51169166?q=80&w=1000&auto=format&fit=crop"
-            alt="Dashboard"
-            className="rounded-[3rem] shadow-2xl border border-blue-200/50 dark:border-blue-800/30 relative z-10"
-          />
-        </motion.div>
+        
       </div>
     </section>
   )

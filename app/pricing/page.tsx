@@ -291,7 +291,7 @@ const hourlyPlans = [
         <div className="max-w-7xl mx-auto px-6">
 
           {/* SECTION HEADING */}
-          <div className="text-center mb-12">
+          <div className="text-center mb-8">
             <h2 className="text-3xl md:text-5xl font-black tracking-tighter mb-4">
               Hourly <span className="text-blue-600">Pricing Plans</span>
             </h2>
@@ -325,7 +325,7 @@ const hourlyPlans = [
                     {plan.name}
                   </h3>
 
-                  <p className="text-xl md:text-2xl font-black text-orange-500">
+                  <p className="text-xl md:text-2xl font-black text-blue-600">
                     {currency === "INR"
                       ? "₹" + plan.priceINR
                       : currency === "AUD"
