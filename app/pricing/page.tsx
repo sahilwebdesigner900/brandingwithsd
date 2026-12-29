@@ -206,7 +206,86 @@ const hourlyPlans = [
           </motion.div>
         </div>
       </section>
+
       
+
+      {/* --- MAIN PRICING CARDS --- */}
+      <section className="-mt-32 pb-24 relative z-20">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {plans.map((plan, idx) => (
+              <motion.div
+                key={idx}
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ delay: idx * 0.1 }}
+                viewport={{ once: true }}
+                className={`relative p-8 md:p-12 rounded-[3.5rem] border transition-all duration-500 hover:translate-y-[-10px] ${plan.popular
+                    ? "bg-slate-950 text-white border-blue-500 shadow-[0_30px_60px_-15px_rgba(37,99,235,0.3)] scale-105"
+                    : "bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 shadow-xl"
+                  }`}>
+                {plan.popular && (
+                  <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-gradient-to-r from-blue-600 to-cyan-500 text-white px-6 py-1.5 rounded-full text-xs font-black uppercase tracking-widest">
+                    Most Selected
+                  </div>
+                )}
+                <h3 className="text-2xl font-black mb-2 tracking-tight uppercase">{plan.name}</h3>
+                <p className={`text-sm mb-10 font-medium ${plan.popular ? "text-slate-400" : "text-slate-500"}`}>
+                  {plan.description}
+                </p>
+                <div className="flex items-baseline gap-2 mb-10">
+                  <span className="text-5xl font-black tracking-tighter">
+                    {currency === "INR" ? "₹" : currency === "AUD" ? "A$" : "$"}
+                    {currency === "INR" ? plan.priceINR : currency === "AUD" ? plan.priceAUD : plan.priceUSD}
+                  </span>
+                  <span className="text-xs font-bold opacity-50 uppercase tracking-widest">/ Project</span>
+                </div>
+                <Link href="/contact" className="block mb-10">
+                  <button className={`w-full py-5 rounded-2xl font-black text-lg transition-all flex items-center justify-center gap-2 group ${plan.popular ? "bg-blue-600 hover:bg-blue-500 text-white" : "bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10"
+                    }`}>
+                    {plan.cta} <ArrowRight className="group-hover:translate-x-2 transition-transform" />
+                  </button>
+                </Link>
+                <div className="space-y-4">
+                  {plan.features.map((f, i) => (
+                    <div key={i} className="flex items-center gap-4 text-sm font-bold">
+                      <div className={`p-1 rounded-full ${plan.popular ? "bg-blue-500/20 text-blue-400" : "bg-blue-100 dark:bg-blue-900/30 text-blue-600"}`}>
+                        <Check size={14} />
+                      </div>
+                      {f}
+                    </div>
+                  ))}
+                </div>
+              </motion.div>
+            ))}
+          </div>
+          {/* BONUS VALUE BAR */}
+          <div className="mt-20 p-10 rounded-[3rem] bg-blue-600/5 border border-blue-500/10 flex flex-wrap justify-around gap-10 items-center">
+            <div className="flex items-center gap-4">
+              <ShieldCheck className="text-blue-600" size={32} />
+              <div>
+                <p className="text-xs font-black uppercase tracking-widest text-blue-600">Maintenance</p>
+                <p className="font-bold">12 Months Included</p>
+              </div>
+            </div>
+            <div className="flex items-center gap-4">
+              <Globe className="text-blue-600" size={32} />
+              <div>
+                <p className="text-xs font-black uppercase tracking-widest text-blue-600">Hosting</p>
+                <p className="font-bold">High-Speed SSD</p>
+              </div>
+            </div>
+            <div className="flex items-center gap-4">
+              <Zap className="text-blue-600" size={32} />
+              <div>
+                <p className="text-xs font-black uppercase tracking-widest text-blue-600">Delivery</p>
+                <p className="font-bold">5-14 Business Days</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* --- HOURLY PRICING SECTION --- */}
       <section className="relative z-20 pb-24">
         <div className="max-w-7xl mx-auto px-6">
@@ -291,82 +370,6 @@ const hourlyPlans = [
         </div>
       </section>
 
-      {/* --- MAIN PRICING CARDS --- */}
-      <section className="-mt-32 pb-24 relative z-20">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {plans.map((plan, idx) => (
-              <motion.div
-                key={idx}
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ delay: idx * 0.1 }}
-                viewport={{ once: true }}
-                className={`relative p-8 md:p-12 rounded-[3.5rem] border transition-all duration-500 hover:translate-y-[-10px] ${plan.popular
-                    ? "bg-slate-950 text-white border-blue-500 shadow-[0_30px_60px_-15px_rgba(37,99,235,0.3)] scale-105"
-                    : "bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 shadow-xl"
-                  }`}>
-                {plan.popular && (
-                  <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-gradient-to-r from-blue-600 to-cyan-500 text-white px-6 py-1.5 rounded-full text-xs font-black uppercase tracking-widest">
-                    Most Selected
-                  </div>
-                )}
-                <h3 className="text-2xl font-black mb-2 tracking-tight uppercase">{plan.name}</h3>
-                <p className={`text-sm mb-10 font-medium ${plan.popular ? "text-slate-400" : "text-slate-500"}`}>
-                  {plan.description}
-                </p>
-                <div className="flex items-baseline gap-2 mb-10">
-                  <span className="text-5xl font-black tracking-tighter">
-                    {currency === "INR" ? "₹" : currency === "AUD" ? "A$" : "$"}
-                    {currency === "INR" ? plan.priceINR : currency === "AUD" ? plan.priceAUD : plan.priceUSD}
-                  </span>
-                  <span className="text-xs font-bold opacity-50 uppercase tracking-widest">/ Project</span>
-                </div>
-                <Link href="/contact" className="block mb-10">
-                  <button className={`w-full py-5 rounded-2xl font-black text-lg transition-all flex items-center justify-center gap-2 group ${plan.popular ? "bg-blue-600 hover:bg-blue-500 text-white" : "bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10"
-                    }`}>
-                    {plan.cta} <ArrowRight className="group-hover:translate-x-2 transition-transform" />
-                  </button>
-                </Link>
-                <div className="space-y-4">
-                  {plan.features.map((f, i) => (
-                    <div key={i} className="flex items-center gap-4 text-sm font-bold">
-                      <div className={`p-1 rounded-full ${plan.popular ? "bg-blue-500/20 text-blue-400" : "bg-blue-100 dark:bg-blue-900/30 text-blue-600"}`}>
-                        <Check size={14} />
-                      </div>
-                      {f}
-                    </div>
-                  ))}
-                </div>
-              </motion.div>
-            ))}
-          </div>
-          {/* BONUS VALUE BAR */}
-          <div className="mt-20 p-10 rounded-[3rem] bg-blue-600/5 border border-blue-500/10 flex flex-wrap justify-around gap-10 items-center">
-            <div className="flex items-center gap-4">
-              <ShieldCheck className="text-blue-600" size={32} />
-              <div>
-                <p className="text-xs font-black uppercase tracking-widest text-blue-600">Maintenance</p>
-                <p className="font-bold">12 Months Included</p>
-              </div>
-            </div>
-            <div className="flex items-center gap-4">
-              <Globe className="text-blue-600" size={32} />
-              <div>
-                <p className="text-xs font-black uppercase tracking-widest text-blue-600">Hosting</p>
-                <p className="font-bold">High-Speed SSD</p>
-              </div>
-            </div>
-            <div className="flex items-center gap-4">
-              <Zap className="text-blue-600" size={32} />
-              <div>
-                <p className="text-xs font-black uppercase tracking-widest text-blue-600">Delivery</p>
-                <p className="font-bold">5-14 Business Days</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
       {/* --- STANDALONE SERVICES --- */}
       <section className="py-24 bg-slate-50 dark:bg-white/[0.02]">
         <div className="max-w-7xl mx-auto px-6">
