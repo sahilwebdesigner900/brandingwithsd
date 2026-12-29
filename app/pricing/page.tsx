@@ -142,6 +142,33 @@ const standaloneServices = [
     "Yes. We offer website maintenance, security updates, backups, performance optimization, and technical support to ensure your website continues to perform at its best.",
 },
 ]
+// --- HOURLY PRICING PLANS ---
+const hourlyPlans = [
+  {
+    name: "Basic",
+    priceINR: "299",
+    priceUSD: "4",
+    priceAUD: "5",
+    hours: "20 hours",
+    weekly: "10 hours per week",
+  },
+  {
+    name: "Premium",
+    priceINR: "499",
+    priceUSD: "6",
+    priceAUD: "9",
+    hours: "30 hours",
+    weekly: "15 hours per week",
+  },
+  {
+    name: "Platinum",
+    priceINR: "699",
+    priceUSD: "8",
+    priceAUD: "12",
+    hours: "40 hours",
+    weekly: "20 hours per week",
+  },
+]
 
   const filteredServices = standaloneServices.filter(s =>
     s.name.toLowerCase().includes(searchTerm.toLowerCase())
@@ -179,6 +206,90 @@ const standaloneServices = [
           </motion.div>
         </div>
       </section>
+      
+      {/* --- HOURLY PRICING SECTION --- */}
+      <section className="relative z-20 pb-24">
+        <div className="max-w-7xl mx-auto px-6">
+
+          {/* SECTION HEADING */}
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-5xl font-black tracking-tighter mb-4">
+              Hourly <span className="text-blue-600">Pricing Plans</span>
+            </h2>
+
+            <p className="text-slate-500 font-medium">
+              Flexible working hours for your website and digital projects.
+            </p>
+          </div>
+
+          {/* HOURLY CARDS */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+            {hourlyPlans.map((plan, idx) => (
+              <motion.div
+                key={plan.name}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ delay: idx * 0.1 }}
+                viewport={{ once: true }}
+                className="group relative p-6 md:p-7 rounded-xl
+                bg-[#f0f0f0] dark:bg-slate-900
+                border border-slate-200 dark:border-slate-800
+                hover:shadow-xl hover:-translate-y-1
+                transition-all duration-300"
+              >
+
+                {/* TOP ROW */}
+                <div className="flex items-center justify-between mb-16">
+
+                  <h3 className="text-base font-medium text-slate-600 dark:text-slate-300">
+                    {plan.name}
+                  </h3>
+
+                  <p className="text-xl md:text-2xl font-black text-orange-500">
+                    {currency === "INR"
+                      ? "₹" + plan.priceINR
+                      : currency === "AUD"
+                        ? "A$" + plan.priceAUD
+                        : "$" + plan.priceUSD
+                    }
+                    <span className="text-sm font-bold">/h</span>
+                  </p>
+
+                </div>
+
+                {/* BOTTOM ROW */}
+                <Link href="/contact" className="block">
+
+                  <div className="flex items-end justify-between">
+
+                    <div>
+                      <h4 className="text-2xl font-black tracking-tight text-slate-950 dark:text-white mb-1">
+                        {plan.hours}
+                      </h4>
+
+                      <p className="text-sm md:text-base text-slate-500 dark:text-slate-400">
+                        {plan.weekly}
+                      </p>
+                    </div>
+
+                    <ArrowRight
+                      size={25}
+                      className="text-slate-600 dark:text-slate-300
+                      -rotate-45 group-hover:translate-x-1
+                      group-hover:-translate-y-1 transition-transform"
+                    />
+
+                  </div>
+
+                </Link>
+
+              </motion.div>
+            ))}
+
+          </div>
+        </div>
+      </section>
 
       {/* --- MAIN PRICING CARDS --- */}
       <section className="-mt-32 pb-24 relative z-20">
@@ -194,19 +305,16 @@ const standaloneServices = [
                 className={`relative p-8 md:p-12 rounded-[3.5rem] border transition-all duration-500 hover:translate-y-[-10px] ${plan.popular
                     ? "bg-slate-950 text-white border-blue-500 shadow-[0_30px_60px_-15px_rgba(37,99,235,0.3)] scale-105"
                     : "bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 shadow-xl"
-                  }`}
-              >
+                  }`}>
                 {plan.popular && (
                   <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-gradient-to-r from-blue-600 to-cyan-500 text-white px-6 py-1.5 rounded-full text-xs font-black uppercase tracking-widest">
                     Most Selected
                   </div>
                 )}
-
                 <h3 className="text-2xl font-black mb-2 tracking-tight uppercase">{plan.name}</h3>
                 <p className={`text-sm mb-10 font-medium ${plan.popular ? "text-slate-400" : "text-slate-500"}`}>
                   {plan.description}
                 </p>
-
                 <div className="flex items-baseline gap-2 mb-10">
                   <span className="text-5xl font-black tracking-tighter">
                     {currency === "INR" ? "₹" : currency === "AUD" ? "A$" : "$"}
@@ -214,14 +322,12 @@ const standaloneServices = [
                   </span>
                   <span className="text-xs font-bold opacity-50 uppercase tracking-widest">/ Project</span>
                 </div>
-
                 <Link href="/contact" className="block mb-10">
                   <button className={`w-full py-5 rounded-2xl font-black text-lg transition-all flex items-center justify-center gap-2 group ${plan.popular ? "bg-blue-600 hover:bg-blue-500 text-white" : "bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10"
                     }`}>
                     {plan.cta} <ArrowRight className="group-hover:translate-x-2 transition-transform" />
                   </button>
                 </Link>
-
                 <div className="space-y-4">
                   {plan.features.map((f, i) => (
                     <div key={i} className="flex items-center gap-4 text-sm font-bold">
@@ -235,7 +341,6 @@ const standaloneServices = [
               </motion.div>
             ))}
           </div>
-
           {/* BONUS VALUE BAR */}
           <div className="mt-20 p-10 rounded-[3rem] bg-blue-600/5 border border-blue-500/10 flex flex-wrap justify-around gap-10 items-center">
             <div className="flex items-center gap-4">
@@ -262,7 +367,6 @@ const standaloneServices = [
           </div>
         </div>
       </section>
-
       {/* --- STANDALONE SERVICES --- */}
       <section className="py-24 bg-slate-50 dark:bg-white/[0.02]">
         <div className="max-w-7xl mx-auto px-6">
@@ -283,22 +387,19 @@ const standaloneServices = [
          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             <AnimatePresence mode="popLayout">
               {filteredServices.map((service: any, i: number) => (
-                
                 <div
                   key={service.name}
                   className="p-10 rounded-[2.5rem] text-center 
                   bg-white dark:bg-slate-900 
                   border border-slate-200 dark:border-slate-800
-                  shadow-sm"
-                >
+                  shadow-sm" >
                   {/* 🖼️ LOGO CENTER */}
                   <div className="flex justify-center mb-8">
                     <div className="flex items-center justify-center">
                       <img
                         src={service.image}
                         alt={service.name}
-                        className="w-40 h-20 object-contain"
-                      />
+                        className="w-40 h-20 object-contain" />
                     </div>
                   </div>
                   {/* 🧠 TITLE */}
@@ -330,23 +431,19 @@ const standaloneServices = [
           </div>
         </div>
       </section>
-
       {/* --- FAQ SECTION --- */}
       <section className="py-24">
         <div className="max-w-4xl mx-auto px-6">
           <h2 className="text-4xl md:text-6xl font-black tracking-tighter text-center mb-16">Pricing <span className="text-blue-600">FAQ's</span></h2>
-
           <div className="space-y-4">
             {faqs.map((faq, i) => (
               <div
                 key={i}
                 className={`rounded-[2rem] border transition-all duration-500 ${openFaq === i ? "bg-white dark:bg-slate-900 border-blue-500/50 shadow-2xl" : "border-slate-100 dark:border-slate-800"
-                  }`}
-              >
+                  }`} >
                 <button
                   onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                  className="w-full flex items-center justify-between p-8 text-left"
-                >
+                  className="w-full flex items-center justify-between p-8 text-left" >
                   <span className="text-lg font-black tracking-tight">{faq.question}</span>
                   <div className={`p-2 rounded-full transition-transform ${openFaq === i ? "bg-blue-600 text-white rotate-180" : "bg-slate-100 dark:bg-slate-800"}`}>
                     {openFaq === i ? <Minus size={20} /> : <Plus size={20} />}
