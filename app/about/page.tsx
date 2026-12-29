@@ -18,12 +18,12 @@ import Link from "next/link"
 
 const teamMembers = [
   { name: "Sahil Dutt", role: "Founder & Lead Designer/Developer", image: "/my-image-4.jpeg" },
-  { name: "Taniya", role: "Manager", image: "/team/webdesigner.webp" },
+  { name: "GurSewak Sidhu", role: "Manager", image: "/team/gur-sidhu.jpeg" },
   { name: "Amritpal Singh", role: "SEO Specialist", image: "/team/seoexpert.webp" },
   { name: "Sumitpal Singh", role: "Senior Designer", image: "/team/sumitpal.webp" },
-  { name: "Fateh", role: "Digital Marketing Strategist", image: "https://i.pravatar.cc/400?u=4" },
-  { name: "Fateh", role: "Full Stack Developer", image: "https://i.pravatar.cc/400?u=5" },
-  { name: "Gagan", role: "Web Hosting Manager", image: "https://i.pravatar.cc/400?u=5" },
+  // { name: "Fateh", role: "Digital Marketing Strategist", image: "https://i.pravatar.cc/400?u=4" },
+  // { name: "Fateh", role: "Full Stack Developer", image: "https://i.pravatar.cc/400?u=5" },
+  // { name: "Gagan", role: "Web Hosting Manager", image: "https://i.pravatar.cc/400?u=5" },
 ]
 const testimonials = [
   {
