@@ -18,7 +18,7 @@ import Link from "next/link"
 
 const teamMembers = [
   { name: "Sahil Dutt", role: "Founder & Lead Designer/Developer", image: "/my-image-4.jpeg" },
-  { name: "TimTim", role: "Manager", image: "/team/sahil-roboti-avtar.png" },
+  { name: "TimTim", role: "Manager", image: "/team/one-ratio-one-sahil-ai.png" },
   { name: "Amritpal Singh", role: "SEO Specialist", image: "/team/seoexpert.webp" },
   { name: "Sumitpal Singh", role: "Senior Designer", image: "/team/sumitpal.webp" },
   { name: "GurSewak Sidhu", role: "Digital Marketing Strategist", image: "/team/gur-sidhu.jpeg" },
@@ -143,7 +143,7 @@ export default function AboutPage() {
                 repeat: Infinity, }} >
               {[...teamMembers, ...teamMembers].map((member, i) => (
                 <div key={member.name + i}
-                  className="w-[300px] flex-shrink-0 bg-white dark:bg-slate-900 rounded-[2rem] p-5 border border-slate-200 dark:border-slate-800 shadow-sm">
+                  className="w-[300px] flex-shrink-0 bg-white dark:bg-slate-900 rounded-[2rem] p-3 border border-slate-200 dark:border-slate-800 shadow-sm">
                   {/* IMAGE */}
                   <div className="overflow-hidden rounded-[1.5rem] mb-5 aspect-square">
                     <img src={member.image}
