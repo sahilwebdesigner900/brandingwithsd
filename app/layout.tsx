@@ -3,7 +3,6 @@ import "react-phone-input-2/lib/style.css"
 import type { Metadata } from "next"
 import { Jost } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
-import { GoogleAnalytics } from '@next/third-parties/google'
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
   
@@ -117,7 +116,6 @@ export default function RootLayout({
           {children}
         </ThemeProvider>
         <Analytics />
-        <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID!} />
       </body>
     </html>
   )
